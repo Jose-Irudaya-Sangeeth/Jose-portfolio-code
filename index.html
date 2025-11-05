@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>S. JOSE IRUDAYA SANGEETH — Portfolio</title>
+  <meta name="description" content="Portfolio of S. Jose Irudaya Sangeeth — Teaching / Online Tutor. Resume content included." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1020;
+      --muted:#9aa6b2;
+      --text:#e6eef6;
+      --accent-a:#ff6b6b;
+      --accent-b:#ffd166;
+      --accent-c:#6be3ff;
+      --accent-d:#8a7bff;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:"Inter",system-ui;
+      background:linear-gradient(180deg,#071023,#0b1020);
+      color:var(--text);
+      padding:3px;
+      display:flex;
+      justify-content:center;
+    }
+
+    main{
+      width:100%;
+      max-width:1100px;
+      display:grid;
+      grid-template-columns:320px 1fr;
+      gap:24px;
+      background:rgba(255,255,255,0.03);
+      border-radius:14px;
+      box-shadow:0 12px 40px rgba(0,0,0,0.6);
+      padding:24px;
+    }
+
+    header{
+      grid-column:1 / -1;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      flex-wrap:wrap;
+      gap:12px;
+      border-bottom:1px solid rgba(255,255,255,0.05);
+      padding-bottom:12px;
+    }
+
+    .hero{
+      display:flex;
+      align-items:center;
+      gap:14px;
+    }
+
+    .badge{
+      width:70px;height:70px;
+      border-radius:12px;
+      display:flex;align-items:center;justify-content:center;
+      background:linear-gradient(135deg,var(--accent-a),var(--accent-b));
+      color:#082236;font-weight:700;font-size:20px;
+      box-shadow:0 8px 25px rgba(255,107,107,0.3);
+    }
+
+    h1{font-size:18px;}
+    .subtitle{color:var(--muted);font-size:13px;margin-top:4px;}
+    .contact-info{color:var(--muted);font-size:13px;}
+    .contact-info a{color:var(--text);text-decoration:none;}
+
+    .panel,.content{
+      background:rgba(255,255,255,0.02);
+      border-radius:12px;
+      padding:18px;
+    }
+
+    .section-title{
+      color:var(--accent-c);
+      font-weight:700;
+      margin-bottom:8px;
+      font-size:13px;
+    }
+
+    .profile-text{color:var(--muted);font-size:13px;margin-bottom:12px;line-height:1.5;}
+
+    ul.skills{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;}
+    .skill{background:linear-gradient(90deg,var(--accent-a),var(--accent-b));color:#082236;padding:6px 10px;border-radius:8px;font-size:12px;}
+
+    table.edu{width:100%;border-collapse:collapse;margin-bottom:14px;}
+    table.edu th,table.edu td{padding:10px;text-align:left;font-size:13px;}
+    table.edu thead{background:linear-gradient(90deg,var(--accent-d),var(--accent-c));color:#06202b;}
+    table.edu tbody tr:nth-child(odd){background:rgba(255,255,255,0.02);}
+    table.edu tbody tr:hover{background:rgba(138,123,255,0.1);}
+    table.edu td{color:var(--muted);}
+
+    ul.cert-list,ul.strength-list{list-style:none;font-size:13px;color:var(--muted);}
+    li{margin-bottom:6px;}
+
+    .job{margin-bottom:12px;}
+    .job-title{font-weight:700;color:var(--text);margin-bottom:6px;}
+    .job p{color:var(--muted);font-size:13px;line-height:1.5;margin-bottom:6px;}
+
+    .project{margin-bottom:10px;}
+    .project .p-title{font-weight:700;color:var(--text);}
+    .project .p-desc{font-size:13px;color:var(--muted);margin:6px 0;}
+
+    /* contact form */
+    form.contact-form{
+      display:flex;flex-direction:column;gap:10px;margin-top:14px;
+    }
+    form.contact-form input,form.contact-form textarea{
+      background:rgba(255,255,255,0.05);
+      border:none;
+      color:var(--text);
+      padding:10px 12px;
+      border-radius:8px;
+      font-size:13px;
+    }
+    form.contact-form textarea{min-height:100px;resize:vertical;}
+    form.contact-form button{
+      background:linear-gradient(90deg,var(--accent-a),var(--accent-d));
+      border:none;
+      color:#082236;
+      font-weight:700;
+      padding:10px 14px;
+      border-radius:8px;
+      cursor:pointer;
+      transition:all 0.3s ease;
+    }
+    form.contact-form button:hover{
+      transform:translateY(-2px);
+      box-shadow:0 6px 20px rgba(138,123,255,0.3);
+    }
+
+    footer{
+      grid-column:1 / -1;
+      border-top:1px solid rgba(255,255,255,0.05);
+      color:var(--muted);
+      font-size:13px;
+      text-align:center;
+      padding-top:10px;
+      margin-top:10px;
+    }
+
+    @media(max-width:880px){
+      main{grid-template-columns:1fr;padding:8px;}
+      header{flex-direction:column;align-items:flex-start;}
+      .badge{width:64px;height:64px;font-size:18px;}
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="hero">
+        <div class="badge">JIS</div>
+        <div>
+          <h1>JOSE IRUDAYA SANGEETH S</h1>
+          <div class="subtitle">Teaching / Online Tutor — Web Development & Scratch Programming</div>
+        </div>
+      </div>
+      <div class="contact-info">
+        Hasthampatti, Salem, Tamilnadu • 
+        <a href="tel:+916380763745">+91 6380763745</a> • 
+        <a href="mailto:jose13y14@gmail.com">jose13y14@gmail.com</a>
+      </div>
+    </header>
+
+    <aside class="panel">
+      <div class="section-title">PROFILE</div>
+      <div class="profile-text">
+        Interested to work in a prestigious organization providing good opportunity to enhance my knowledge and having a congenial working environment.
+      </div>
+
+      <div class="section-title">TECHNICAL SKILLS</div>
+      <ul class="skills">
+        <li class="skill">C</li>
+        <li class="skill">C++</li>
+        <li class="skill">Python</li>
+        <li class="skill">HTML & CSS</li>
+        <li class="skill">JavaScript</li>
+        <li class="skill">AWS: EC2, S3, Lambda</li>
+        <li class="skill">DB: MySQL & Oracle</li>
+        <li class="skill">GitHub</li>
+      </ul>
+
+      <div class="section-title">EDUCATION</div>
+      <table class="edu">
+        <thead>
+          <tr><th>Qualification</th><th>Institution</th><th>Year</th><th>Percentage</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>MCA</td><td>Thiagarajar College of Engineering</td><td>2016</td><td>74.6%</td></tr>
+          <tr><td>B.Sc Computer Science</td><td>The American College</td><td>2013</td><td>62.6%</td></tr>
+          <tr><td>HSC</td><td>EBG Matric Hr Sec School</td><td>2010</td><td>74%</td></tr>
+          <tr><td>SSLC</td><td>Velammal Matric Hr Sec School</td><td>2008</td><td>83.8%</td></tr>
+        </tbody>
+      </table>
+
+      <div class="section-title">CERTIFICATIONS</div>
+      <ul class="cert-list">
+        <li>Completed In-Plant Training on 'Web Development' at CODEBIND Technologies, Chennai.</li>
+        <li>Completed Certification Course in LAMP at Winways Infomatics Private Ltd, Madurai.</li>
+      </ul>
+
+      <div class="section-title">STRENGTHS</div>
+      <ul class="strength-list">
+        <li>Flexibility and Adaptability</li>
+        <li>Self-Motivation and Discipline</li>
+        <li>Problem Solving</li>
+        <li>Technology Integration</li>
+        <li>Time Management</li>
+        <li>Communication</li>
+      </ul>
+    </aside>
+
+    <section class="content">
+      <div class="section-title">WORK EXPERIENCE</div>
+      <div class="job">
+        <div class="job-title">Worked independently on freelance projects as a freelancer.</div>
+        <p>Private tutoring for school students and kids.</p>
+        <p>Helped students improve academic performance and exam readiness.</p>
+        <p>Encouraged critical thinking and study techniques, resulting in measurable academic growth.</p>
+        <p>Developed tailored lesson plans to suit different learning abilities and improved students' foundational understanding.</p>
+        <p>Currently working as an Online Tutor at Pinnacle Xplore, Georgia, teaching Web Development and Scratch Programming for school kids.</p>
+      </div>
+
+      <div class="section-title">PROJECTS</div>
+      <div class="project">
+        <div class="p-title">Online Examination System (UG Project)</div>
+        <div class="p-desc">An online examination platform allowing users to test their skills with unique credentials. Users can choose their preferred test areas and track results.</div>
+        <div class="p-desc">Programming Language: ASP.NET | Database: Oracle</div>
+      </div>
+      <div class="project">
+        <div class="p-title">Project Tracking Analysis System (PG Project)</div>
+        <div class="p-desc">A project management tool enabling multiple teams to collaborate and communicate efficiently within an organization.</div>
+        <div class="p-desc">Programming Language: PHP | Database: MySQL</div>
+      </div>
+
+      <div class="section-title">CONTACT FORM</div>
+      <form class="contact-form" action="https://formspree.io/f/xpwzwbkr" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="_replyto" placeholder="Your Email" required>
+        <input type="text" name="subject" placeholder="Subject">
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <footer>
+      © Designed by Jose — Responsive on Desktop & Mobile
+    </footer>
+  </main>
+</body>
+</html>
